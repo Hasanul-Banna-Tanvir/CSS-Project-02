@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul , ol {
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}
+.container{
+    width: 1440px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+:root {
+    --font-family: "Poppins", sans-serif;
+    --second-family: "Montserrat", sans-serif;
+    --primary: #b88e2f;
+}
+/* nav */
+nav{
+    background-color: #fff;
+    border: 1px solid #000;
+
+}
+nav .row{
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+nav ul{
+    display: flex;
+}
+nav ul li a{
+    padding: 10px 50px;
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+color: #000;
+position: relative;
+}
+
+nav .icon a{
+    padding: 10px;
+}
+.mobile_menu{
+    display: none;
+}
+/* nav */
+/* banner */
+#banner{
+    position: relative;
+}
+#banner .new{
+    background: #fff3e3;
+    border-radius: 10px;
+    width: 600px;
+    height: 400px;
+    position: absolute;
+    transform: translateX(130%)translateY(-130%);
+    padding: 30px 25px;
+    align-items: center;
+}
+#banner.new h5{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 16px;
+letter-spacing: 0.19em;
+color: #333;
+padding: 0 0 5px 3px;
+
+}
+#banner .new h3{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 52px;
+line-height: 125%;
+color: var(--primary);
+padding: 0 0 17px 0;
+}
+#banner .new p{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 133%;
+color: #333;
+padding: 0 0 46px 0;
+}
+#banner .new a{
+    background: var(--primary);
+    padding: 25px 72px;
+display: inline-block;
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 16px;
+text-transform: uppercase;
+color: #fff;
+border-radius: 10px;
+}
+/* banner */
+/* Range */
+#range{
+    margin: 30px 0;
+}
+#range .head{
+    justify-items: center;
+}
+#range .room{
+    margin: 30px;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+#range .head h3{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+color: #333;
+}
+#range .head p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+text-align: center;
+color: #666;
+}
+#range .sub-room{
+    justify-items: center;
+}
+#range .sub-room img{
+    border-radius: 10px;
+}
+#range .sub-room p{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 24px;
+text-align: center;
+color: #333;
+padding-top: 20px;
+}
+#range .sub-room img:hover{
+    transform: scale(1.1);
+    transition: 0.5s all;
+}
+/* Range */
+/* Products */
+
+#product .head{
+    justify-items: center;
+}
+#product .head h4{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 40px;
+line-height: 120%;
+text-align: center;
+color: #3a3a3a;
+}
+#product .product-card .image-wrapper{
+    position: relative; 
+    display: inline-block;   
+}
+
+#product .product-card .overlay{
+    position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6); 
+  color: #fff;
+  opacity: 0;
+  transition:  0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  gap: 15px;
+}
+#product .product-card .image-wrapper:hover .overlay {
+  opacity: 1;
+}
+#product .product-card .discount-badge{
+    position: absolute;
+    height: 40px;
+    width: 40px;
+    background-color:#e97171;
+    top: 10px;
+    right: 10px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 40px;
+    color: #fff;
+    border-radius: 100%;
+    text-align: center;
+}
+#product .product-card .discount{
+    position: absolute;
+    height: 40px;
+    width: 40px;
+    background-color: #2EC1AC;
+    top: 10px;
+    right: 10px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 40px;
+    color: #fff;
+    border-radius: 100%;
+    text-align: center;
+}
+#product .product-info h3{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 24px;
+line-height: 120%;
+color: #3a3a3a;
+}
+#product .product-info p{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+color: #898989;
+}
+#product .prices .current-price{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: #3a3a3a;
+}
+#product .prices .old-price{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+text-decoration: line-through;
+color: #b0b0b0;
+}
+#product .product-card{
+    width: 23%;
+    justify-content: space-between;
+    padding: 20px 0px 15px 20px;
+}
+#product .container .button a {
+    border: 1px solid var(--primary);
+    margin: 10px auto; 
+    height: 50px;
+    width: 250px;
+    background: #fff;
+    display: flex;              
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--primary);
+    text-decoration: none;
+    border-radius: 6px; 
+}
+#product .container .button a:hover{
+    background-color: #b88e2f;
+    color: #fff;
+    border: 1px solid #070502;
+}
+/* Products */
+/* Peace */
+#peace{
+    margin: 20px 0px;
+}
+#peace .main-content {
+    width: 30%;
+    padding: 120px 50px;
+    align-items: center;
+}
+#peace .main-content h4{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 40px;
+line-height: 120%;
+color: #3a3a3a;
+}
+#peace .main-content p{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+color: #616161;
+padding: 20px 0px 0px 0px;
+}
+#peace .main-content a{
+    
+    padding: 15px 35px;
+    display: inline-block;
+    background: var(--primary);
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 16px;
+line-height: 150%;
+color: #fff;
+border-radius: 5px;
+margin-top: 20px;
+}
+#peace .peace-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#peace .slide {
+  display: flex;
+  gap: 20px;
+  width: 60%;
+
+}
+
+/* Peace */

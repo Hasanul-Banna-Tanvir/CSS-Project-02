@@ -1,0 +1,56 @@
+@media (max-width: 768px) {
+
+    /* nav */
+  nav .menu{
+        display: none;
+    }
+    nav .icon{
+        display: none;
+    }
+    .container{
+        width: 100%;
+    }
+    .mobile_menu{
+        display: block;
+        cursor: pointer;
+    }
+/* BANNER */
+    #banner .container{
+        position: relative;
+    
+        padding: 20px;
+    }
+    #banner .new {
+        position:absolute;
+        transform: translateY(-150%);
+    width: 90%;
+    height: auto;
+    position: static;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  #banner .new h3 {
+    font-size: 32px;
+  }
+
+  #banner .new p {
+    font-size: 16px;
+  }
+
+  #banner .new a {
+    padding: 15px 40px;
+    font-size: 14px;
+  }
+/* range */
+#range{
+    margin: 10;
+}
+#product .product-card{
+  width: 100%;
+}
+#peace .main-content{
+  width: 100%;
+}
+
+}
